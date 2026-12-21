@@ -16,14 +16,14 @@ const {useState, useMemo, useRef, useEffect} = React;
 
 const D=[
 {n:"行政長官",c:"行政長官",ph:"（853）2872 6886，（853）2856 5555",fx:"（853）2872 6168",em:"",ad:"澳門南灣大馬路澳門特別行政區政府總部",w:"https://www.gce.gov.mo",L:[{r:"行政長官",p:"岑浩輝"},{r:"辦公室主任",p:"陳格"}]},
-{n:"澳門特別行政區維護國家安全委員會秘書處",c:"行政長官",ph:"",fx:"",em:"",ad:"",w:"",L:[{r:"秘書長",p:"陳子勁"},{r:"副秘書長",p:"薛仲明"}]},
+{n:"澳門特別行政區維護國家安全委員會秘書處",c:"行政長官",ph:"",fx:"",em:"",ad:"",w:"",L:[{r:"秘書長",p:"陳子勁"},{r:"副秘書長",p:"薛仲明"},{r:"副秘書長",p:"賴文威"},{r:"助理秘書長",p:"許秋雲"}]},
 {n:"政府總部事務局",c:"行政長官",ph:"（853）2856 5555,（853）2872 6886",fx:"（853）2872 5212",em:"dsasg@raem.gov.mo",ad:"澳門官印局街20號",w:"https://www.dsasg.gov.mo",L:[{r:"局長",p:"雷子燊"}]},
 {n:"政策研究和區域發展局",c:"行政長官",ph:"（853）2882 3419",fx:"（853）2882 3415",em:"contact@dsepdr.gov.mo",ad:"澳門氹仔體育路 185 - 195號",w:"http://www.dsepdr.gov.mo",L:[{r:"局長",p:"張作文"},{r:"副局長",p:"吳海恩"}]},
 {n:"澳門基金會",c:"行政長官",ph:"（853）2896 6777（一般事務）\n（853）8795 0950（諮詢、建議、投訴、舉報及非緊急求助）",fx:"（853）2896 8658（總務）\n（853）2835 6016（資助監察處）\n（853）2872 5688（活動處）\n（853）8988 0299（諮詢、建議、投訴、舉報及非緊急求助）",em:"opinion@fm.org.mo（諮詢、建議、投訴、舉報及非緊急求助）",ad:"澳門路環紅荷路108號政府(路環)辦公大樓7-9樓",w:"http://www.fmac.org.mo",L:[{r:"行政委員會主席",p:"吳志良"},{r:"行政委員會副主席",p:"鍾怡"}]},
 {n:"澳門教科文中心",c:"行政長官",ph:"（853）2896 6777",fx:"（853）2872 5688",em:"da_info@fm.org.mo",ad:"澳門新口岸新填海區宋玉生廣場403至439號澳門教科文中心",w:"https://www.fmac.org.mo",L:[]},
 {n:"新聞局",c:"行政長官",ph:"（853）2833 2886",fx:"（853）2835 5426",em:"info@gcs.gov.mo",ad:"澳門南灣大馬路762 - 804號中華廣場15樓",w:"https://www.gcs.gov.mo/home/zh-hant",L:[{r:"局長",p:"黃樂宜"},{r:"副局長",p:"楊寶琴"}]},
 {n:"個人資料保護局",c:"行政長官",ph:"（853）2871 6006",fx:"（853）2871 6116",em:"info@dspdp.gov.mo",ad:"澳門南灣大馬路804號中華廣場17樓",w:"https://www.dspdp.gov.mo",L:[{r:"局長",p:"楊崇蔚"},{r:"副局長",p:"梁潔芝"}]},
-{n:"公共資產監督管理局",c:"行政長官",ph:"（853）2886 6800 \n 意見反映﹕（853）2886 5088",fx:"（853）2886 6665",em:"info@dsgap.gov.mo",ad:"澳門友誼大馬路918號澳門世界貿易中心大廈4樓",w:"http://www.dsgap.gov.mo",L:[{r:"代局長",p:"廖志漢"}]},
+{n:"公共資產監督管理局",c:"行政長官",ph:"（853）2886 6800 \n 意見反映﹕（853）2886 5088",fx:"（853）2886 6665",em:"info@dsgap.gov.mo",ad:"澳門友誼大馬路918號澳門世界貿易中心大廈4樓",w:"http://www.dsgap.gov.mo",L:[{r:"局長",p:"廖志漢"}]},
 {n:"澳門特別行政區駐北京辦事處",c:"行政長官",ph:"+（86）10 58138010",fx:"+（86）10 58138020",em:"info@draemp.gov.mo",ad:"中國北京市東城區王府井東街8號澳門中心16層（郵政編號100006）",w:"http://www.draemp.gov.mo",L:[{r:"辦事處代主任",p:"韓靜"}]},
 {n:"在台灣澳門經濟文化辦事處",c:"行政長官",ph:"",fx:"",em:"",ad:"(辦事處自2021年6月19日起暫停運作，有關服務安排請參閱部門網址首頁內之公告)",w:"http://www.decm.gov.mo",L:[]},
 {n:"澳門駐里斯本經濟貿易辦事處",c:"行政長官",ph:"+（351）21 7818820",fx:"+（351）21 7979328",em:"decmacau@decmacau.pt",ad:"Avenida 5 de Outubro, n.º 115, 4.º andar, 1069 - 204 Lisboa, Portugal",w:"http://www.decmacau.pt",L:[{r:"辦事處主任",p:"Lúcia Abrantes dos Santos"}]},
@@ -188,7 +188,7 @@ const D=[
 {n:"氹仔及路環社會工作中心（氹仔分站）",c:"社會文化司",ph:"（853）2882 7285",fx:"（853）2882 7763",em:"",ad:"澳門氹仔地堡街泉福新邨第二期第五座地下AI",w:"",L:[]},
 {n:"青洲災民中心",c:"社會文化司",ph:"（853）2859 4471",fx:"（853）2822 6323",em:"",ad:"澳門青洲大馬路",w:"",L:[]},
 {n:"康復服務綜合評估中心",c:"社會文化司",ph:"（853）2840 3927",fx:"（853）2840 3374",em:"",ad:"澳門關閘馬路25號利達新邨第二期2樓",w:"",L:[]},
-{n:"健康生活教育園地",c:"社會文化司",ph:"（853）2878 1718",fx:"（853）2878 1720",em:"",ad:"澳門黑沙環新街577號御景灣地下",w:"",L:[]},
+{n:"健康生活教育園地",c:"社會文化司",ph:"（853）2878 1791",fx:"（853）2878 1720",em:"",ad:"澳門黑沙環新街577號御景灣地下",w:"",L:[]},
 {n:"戒毒及維持治療服務 – 青洲藥物治療中心（美沙酮）",c:"社會文化司",ph:"（853）2835 8844",fx:"（853）2871 5204",em:"",ad:"澳門青洲新街13號青怡大廈第一座1樓",w:"",L:[]},
 {n:"戒毒及維持治療服務 — 黑沙環藥物治療中心（美沙酮）",c:"社會文化司",ph:"（853）2843 7525",fx:"（853）2843 7665",em:"",ad:"澳門黑沙環中街599-671號",w:"",L:[]},
 {n:"戒毒及維持治療服務 –氹仔嘉模藥物治療中心（美沙酮）",c:"社會文化司",ph:"（853）2850 0412",fx:"（853）2850 0413",em:"",ad:"澳門氹仔美副將馬路湖畔大廈第一座1樓",w:"",L:[]},
@@ -213,7 +213,7 @@ const D=[
 {n:"海事博物館",c:"運輸工務司",ph:"（853）2859 5481",fx:"（853）2851 2160",em:"museumaritimo@marine.gov.mo",ad:"澳門媽閣廟前地一號",w:"https://www.museumaritimo.gov.mo",L:[]},
 {n:"航海學校",c:"運輸工務司",ph:"（853）2858 8866,（853）2856 3499,（853）2856 3502",fx:"（853）2896 2528",em:"escola@marine.gov.mo",ad:"澳門河邊新街（媽閣廟前地）",w:"https://www.escola-pilotagem.gov.mo",L:[]},
 {n:"環境保護局",c:"運輸工務司",ph:"總機：（853）2872 5134 \n環保熱線：（853）2876 2626",fx:"（853）2872 5129",em:"info@dspa.gov.mo",ad:"澳門馬交石炮台馬路32號至36號電力公司大樓1樓",w:"http://www.dspa.gov.mo",L:[{r:"局長",p:"葉擴林"},{r:"副局長",p:"韋海揚"},{r:"副局長",p:"許志樑"}]},
-{n:"交通事務局",c:"運輸工務司",ph:"總機：（853）8866 6666\n交通事務專線：（853）8866 6363 （辦公時間由專人接聽，非辦公時段則設有自動錄音系統。）",fx:"（853）2875 0626",em:"info@dsat.gov.mo",ad:"澳門馬交石炮台馬路 33號地下",w:"http://www.dsat.gov.mo",L:[{r:"局長",p:"鄭岳威"},{r:"副局長",p:"莫垂道"},{r:"代副局長",p:"雅永健"}]},
+{n:"交通事務局",c:"運輸工務司",ph:"總機：（853）8866 6666\n交通事務專線：（853）8866 6363 （辦公時間由專人接聽，非辦公時段則設有自動錄音系統。）",fx:"（853）2875 0626",em:"info@dsat.gov.mo",ad:"澳門馬交石炮台馬路 33號地下",w:"http://www.dsat.gov.mo",L:[{r:"局長",p:"鄭岳威"},{r:"副局長",p:"莫垂道"},{r:"副局長",p:"雅永健"}]},
 {n:"民航局",c:"運輸工務司",ph:"(853) 2851 1213",fx:"(853) 2833 8089",em:"aacm@aacm.gov.mo",ad:"澳門新口岸宋玉生廣場336-342號誠豐商業中心18樓",w:"http://www.aacm.gov.mo",L:[{r:"局長",p:"潘華健"},{r:"副局長",p:"馮偉龍"}]},
 {n:"郵電局",c:"運輸工務司",ph:"（853）2857 4491",fx:"（853）2833 6603,（853）8396 8603",em:"cttgeral@ctt.gov.mo",ad:"澳門議事亭前地郵電局總部大樓",w:"https://www.ctt.gov.mo",L:[{r:"代局長",p:"劉蘭華"},{r:"副局長",p:"葉頌華"},{r:"代副局長",p:"譚韻儀"}]},
 {n:"房屋局",c:"運輸工務司",ph:"（853）2859 4875",fx:"（853）8299 4222",em:"info@ihm.gov.mo",ad:"澳門沙梨頭北街238號",w:"https://www.ihm.gov.mo",L:[{r:"局長",p:"任利凌"},{r:"副局長",p:"郭惠嫻"},{r:"代副局長",p:"鄭錫林"}]},
@@ -404,7 +404,7 @@ function App(){
         <div style={{maxWidth:900,margin:"0 auto"}}>
           <h1 style={{fontSize:20,fontWeight:700,margin:0}}>澳門特區政府部門通訊錄</h1>
           <p style={{fontSize:12,opacity:0.5,margin:"6px 0 0"}}>{D.length} 個部門及機構 · 含 {D.reduce((a,d)=>a+d.L.length,0)} 條領導人資料 · 多維度模糊搜尋</p>
-          <p style={{fontSize:11,opacity:0.4,margin:"4px 0 0"}}>上次更新日期：2026-12-14　·　<a href="https://github.com/ronlam1981/macau-gov-directory/blob/main/CHANGELOG.md" target="_blank" rel="noopener noreferrer" style={{color:"inherit",textDecoration:"underline"}}>查看更新紀錄</a>　·　<a href="https://github.com/ronlam1981/macau-gov-directory/actions/workflows/update-data.yml" target="_blank" rel="noopener noreferrer" title="登入 GitHub 後可執行更新" style={{color:"inherit",textDecoration:"underline"}}>手動更新資料</a></p>
+          <p style={{fontSize:11,opacity:0.4,margin:"4px 0 0"}}>上次更新日期：2026-12-21　·　<a href="https://github.com/ronlam1981/macau-gov-directory/blob/main/CHANGELOG.md" target="_blank" rel="noopener noreferrer" style={{color:"inherit",textDecoration:"underline"}}>查看更新紀錄</a>　·　<a href="https://github.com/ronlam1981/macau-gov-directory/actions/workflows/update-data.yml" target="_blank" rel="noopener noreferrer" title="登入 GitHub 後可執行更新" style={{color:"inherit",textDecoration:"underline"}}>手動更新資料</a></p>
         </div>
       </div>
       <div style={{maxWidth:900,margin:"0 auto",padding:"16px 14px 60px"}}>
